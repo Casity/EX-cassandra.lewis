@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://csa84lhklfeay"]
+
+[ext_resource type="Script" uid="uid://cenxotxlhieks" path="res://ui/menu.gd" id="1_bwjgb"]
+[ext_resource type="Texture2D" uid="uid://dofbtaws7omvs" path="res://common/set2_background.png" id="2_jbsda"]
+[ext_resource type="Texture2D" uid="uid://d4j8ymroy07yf" path="res://common/blueJewel.png" id="3_0bcp5"]
+[ext_resource type="Texture2D" uid="uid://dmarpigu7ylnr" path="res://common/coin_17.png" id="4_l8jcj"]
+[ext_resource type="Texture2D" uid="uid://cklbvx1eed0tu" path="res://common/coin_19.png" id="5_cp6tm"]
+[ext_resource type="Texture2D" uid="uid://fs2tcnvoyq18" path="res://common/coin_20.png" id="6_2fd1n"]
+
+[sub_resource type="Animation" id="Animation_jbsda"]
+length = 8.333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BlueJewel:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-128.25, 269.5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Coin19:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-53.000015, 649)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Coin20:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-36.000023, -28)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Coin17:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(515, 30.000061)]
+}
+
+[sub_resource type="Animation" id="Animation_0bcp5"]
+resource_name = "title_screen"
+length = 28.7
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BlueJewel:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335, 1.8666667, 3.8333333, 6.5333333, 7.5, 8.066667, 9.3, 10.766666, 12, 14.033334, 17.233334, 18.9, 21.033333, 22.5, 23.1, 25.7, 26.533333, 28.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1184.0001, -37.00003), Vector2(777.87244, 254.21884), Vector2(543.9999, 25.999954), Vector2(28.999878, 585.00006), Vector2(68, 628), Vector2(233.08069, 496.4616), Vector2(145.99997, 624), Vector2(31.999985, 463), Vector2(250.91211, 249.93855), Vector2(515, 626.00006), Vector2(1054, 25.999939), Vector2(1123, 161.00003), Vector2(542.99994, 621.00006), Vector2(68.99994, 28.999939), Vector2(32.999996, 139.00002), Vector2(905.0001, 684.00006), Vector2(1214, 696.00006), Vector2(1180.6387, -28.313293)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Coin17:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.033333335, 1.8666667, 3.9333334, 4.6666665, 5.266667, 6.5666666, 8.366667, 10.9, 12.7, 14.5, 17, 18.3, 19.6, 19.733334, 20.666666, 23.233334, 25.8, 26.866667, 27.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1187, 681.99994), Vector2(801.1196, 307.60413), Vector2(1121, 601), Vector2(1082, 624.00006), Vector2(979.6657, 474.5315), Vector2(1120, 363), Vector2(827, 32.00006), Vector2(232, 623.99994), Vector2(31.999985, 341.00003), Vector2(416, 34.00003), Vector2(983, 619), Vector2(1120, 481), Vector2(974, 618), Vector2(955.0005, 599.8103), Vector2(833.99994, 619.00006), Vector2(364, 34.000122), Vector2(-33.00003, 455.99997), Vector2(-157, 732), Vector2(1207, 748.00006)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Coin19:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.033333335, 3.9, 5.1, 7.3, 8.266666, 9.433333, 10.833333, 15.066667, 17.2, 17.7, 18.833334, 19.666666, 21.333334, 25.566668),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-34.000008, 689), Vector2(1012.9999, 28), Vector2(1121, 191), Vector2(611.0001, 624), Vector2(371.54858, 406.16565), Vector2(683, 620), Vector2(1115, 153), Vector2(934.99994, 619), Vector2(1117, 417), Vector2(1064.9198, 344.9463), Vector2(1120, 448), Vector2(986.91016, 554.8468), Vector2(1117, 375), Vector2(-30.999939, 678)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Coin20:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.06666667, 1.1, 4.3333335, 5.3, 7.1, 8.033334, 8.266666, 10.233334, 11.033334, 12, 13.433333, 16.133333, 17.7, 19.466667, 21.666666, 22.833334, 25.333334, 26.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-36.000023, -28), Vector2(-36.000023, -28), Vector2(755.99994, 618), Vector2(923.0952, 480.82538), Vector2(445.0001, 622), Vector2(263.34558, 451.80914), Vector2(314.90167, 395.72232), Vector2(33.00006, 65), Vector2(85, 26), Vector2(254.03967, 198.52504), Vector2(421, 29.999985), Vector2(666.99994, 620), Vector2(1006.9927, 329.76236), Vector2(698.0001, 30), Vector2(105.00012, 619), Vector2(34.000008, 487), Vector2(827.00006, -36), Vector2(-17.831604, -28.16842)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_l8jcj"]
+_data = {
+&"RESET": SubResource("Animation_jbsda"),
+&"title_screen": SubResource("Animation_0bcp5")
+}
+
+[node name="Menu" type="Control" unique_id=479765840]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bwjgb")
+
+[node name="Set2Background" type="Sprite2D" parent="." unique_id=232156390]
+position = Vector2(576.00006, 326.00003)
+scale = Vector2(1.7937499, 1.3583333)
+texture = ExtResource("2_jbsda")
+
+[node name="BlueJewel" type="Sprite2D" parent="." unique_id=747585532]
+position = Vector2(-128.25, 269.5)
+scale = Vector2(2.1875, 2.0454545)
+texture = ExtResource("3_0bcp5")
+
+[node name="Coin17" type="Sprite2D" parent="." unique_id=400506512]
+position = Vector2(515, 30.000061)
+scale = Vector2(0.38513514, 0.3783783)
+texture = ExtResource("4_l8jcj")
+
+[node name="Coin19" type="Sprite2D" parent="." unique_id=1285086407]
+position = Vector2(-53.000015, 649)
+scale = Vector2(0.39864874, 0.3783784)
+texture = ExtResource("5_cp6tm")
+
+[node name="Coin20" type="Sprite2D" parent="." unique_id=184874180]
+position = Vector2(-36.000023, -28)
+scale = Vector2(0.37162167, 0.35810807)
+texture = ExtResource("6_2fd1n")
+
+[node name="Start" type="Button" parent="." unique_id=2052124783]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 325.0
+offset_right = 607.0
+offset_bottom = 356.0
+theme_override_font_sizes/font_size = 31
+text = "Start!"
+
+[node name="Label" type="Label" parent="." unique_id=358039992]
+layout_mode = 0
+offset_left = 385.0
+offset_top = 110.0
+offset_right = 809.0
+offset_bottom = 173.0
+theme_override_font_sizes/font_size = 45
+text = "250 Dollars in Debt!"
+
+[node name="HowToPlay" type="Button" parent="." unique_id=1977658322]
+layout_mode = 0
+offset_left = 499.0
+offset_top = 233.0
+offset_right = 689.0
+offset_bottom = 285.0
+theme_override_font_sizes/font_size = 31
+text = "How To Play"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1312810467]
+libraries/ = SubResource("AnimationLibrary_l8jcj")
+autoplay = &"title_screen"
+
+[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="HowToPlay" to="." method="_on_how_to_play_pressed"]

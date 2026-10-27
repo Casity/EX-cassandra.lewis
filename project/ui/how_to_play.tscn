@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://cyqabwsqsl5gu"]
+
+[ext_resource type="Script" uid="uid://cyg8gkc0w2qxt" path="res://ui/how_to_play.gd" id="1_8h64t"]
+[ext_resource type="Texture2D" uid="uid://dofbtaws7omvs" path="res://common/set2_background.png" id="1_dqhua"]
+[ext_resource type="Texture2D" uid="uid://cklbvx1eed0tu" path="res://common/coin_19.png" id="2_8h64t"]
+[ext_resource type="Texture2D" uid="uid://fs2tcnvoyq18" path="res://common/coin_20.png" id="3_6oqp7"]
+[ext_resource type="Texture2D" uid="uid://dmarpigu7ylnr" path="res://common/coin_17.png" id="4_vm1g2"]
+[ext_resource type="Texture2D" uid="uid://d4j8ymroy07yf" path="res://common/blueJewel.png" id="5_bj6rj"]
+
+[node name="HowToPlay" type="Control" unique_id=1355852818]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8h64t")
+
+[node name="Set2Background" type="Sprite2D" parent="." unique_id=467704703]
+position = Vector2(576, 323.99997)
+scale = Vector2(1.8, 1.3499999)
+texture = ExtResource("1_dqhua")
+
+[node name="Instructions" type="Label" parent="." unique_id=1465608672]
+layout_mode = 1
+offset_left = 2.0
+offset_top = 78.0
+offset_right = 1146.0
+offset_bottom = 223.0
+theme_override_font_sizes/font_size = 24
+text = "You are 250 dollars in debt and you have 25 seconds to collect money.
+ The lower you go the more valuble the item.
+A - To move left
+D - To move right
+W - To jump"
+horizontal_alignment = 1
+
+[node name="Coin19" type="Sprite2D" parent="." unique_id=170446612]
+position = Vector2(402.75, 303)
+scale = Vector2(0.47297296, 0.47297296)
+texture = ExtResource("2_8h64t")
+
+[node name="Coin20" type="Sprite2D" parent="." unique_id=185621045]
+position = Vector2(402.74997, 386)
+scale = Vector2(0.4864865, 0.4864865)
+texture = ExtResource("3_6oqp7")
+
+[node name="Coin17" type="Sprite2D" parent="." unique_id=296755100]
+position = Vector2(403.74997, 472.99997)
+scale = Vector2(0.4864865, 0.47972974)
+texture = ExtResource("4_vm1g2")
+
+[node name="BlueJewel" type="Sprite2D" parent="." unique_id=1382315423]
+position = Vector2(403.00003, 549)
+scale = Vector2(3.3958328, 2.931815)
+texture = ExtResource("5_bj6rj")
+
+[node name="CopperCoin" type="Label" parent="." unique_id=92842195]
+layout_mode = 0
+offset_left = 463.74997
+offset_top = 273.99997
+offset_right = 1070.75
+offset_bottom = 320.99997
+theme_override_font_sizes/font_size = 34
+text = "Copper Coin: $1.00"
+
+[node name="SilverCoin" type="Label" parent="." unique_id=1133617587]
+layout_mode = 0
+offset_left = 468.74997
+offset_top = 352.99997
+offset_right = 1075.75
+offset_bottom = 399.99997
+theme_override_font_sizes/font_size = 34
+text = "Silver Coin: $5.25"
+
+[node name="GoldCoin" type="Label" parent="." unique_id=48285745]
+layout_mode = 0
+offset_left = 467.0
+offset_top = 449.0
+offset_right = 1074.0
+offset_bottom = 496.0
+theme_override_font_sizes/font_size = 34
+text = "Gold Coin: $15.50"
+
+[node name="Jewel" type="Label" parent="." unique_id=1473248347]
+layout_mode = 0
+offset_left = 473.0
+offset_top = 518.0
+offset_right = 1080.0
+offset_bottom = 565.0
+theme_override_font_sizes/font_size = 34
+text = "Jewel: $25.50"
+
+[node name="HowToPlay" type="Label" parent="." unique_id=280885007]
+layout_mode = 0
+offset_top = 21.0
+offset_right = 1151.0
+offset_bottom = 76.0
+theme_override_font_sizes/font_size = 40
+text = "How To Play"
+horizontal_alignment = 1
+
+[node name="Menu" type="Button" parent="." unique_id=1489209430]
+layout_mode = 0
+offset_left = 495.0
+offset_top = 580.0
+offset_right = 635.0
+offset_bottom = 636.0
+theme_override_font_sizes/font_size = 29
+text = "Menu"
+
+[connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]

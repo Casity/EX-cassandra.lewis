@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://chpm0qu614x8l"]
+
+[ext_resource type="AudioStream" uid="uid://be6i4gn5wqxin" path="res://global/no_time_to_waste.ogg" id="1_5gvh2"]
+[ext_resource type="Script" uid="uid://c28qj6hnn6ioy" path="res://global/audio_stream_player.gd" id="1_iqpsv"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=2109277438]
+stream = ExtResource("1_5gvh2")
+script = ExtResource("1_iqpsv")

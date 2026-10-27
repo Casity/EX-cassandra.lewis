@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://b2d3akvak13sh"]
+
+[ext_resource type="Script" uid="uid://r5g4hulujg1h" path="res://ui/hud.gd" id="1_276te"]
+[ext_resource type="Texture2D" uid="uid://bhpqmb184yv47" path="res://icon.svg" id="1_rbyyf"]
+
+[node name="Hud" type="Control" unique_id=1638796365]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_276te")
+
+[node name="Money" type="Label" parent="." unique_id=2089705132]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 3.0
+offset_right = 234.0
+offset_bottom = 49.0
+theme_override_font_sizes/font_size = 33
+text = "$0.00/250.00"
+
+[node name="Timer" type="Label" parent="." unique_id=1314693028]
+layout_mode = 0
+offset_left = 83.0
+offset_top = 48.0
+offset_right = 165.0
+offset_bottom = 94.0
+theme_override_font_sizes/font_size = 33
+text = "25.0s"
+
+[node name="GameOver" type="Control" parent="." unique_id=1353242685]
+visible = false
+anchors_preset = 0
+offset_left = 257.0
+offset_top = 259.0
+offset_right = 893.0
+offset_bottom = 528.0
+
+[node name="Sprite2D" type="Sprite2D" parent="GameOver" unique_id=1750647623]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+position = Vector2(316.00006, 117)
+scale = Vector2(3.5234377, 1.8984376)
+texture = ExtResource("1_rbyyf")
+
+[node name="Result" type="Label" parent="GameOver" unique_id=25004403]
+layout_mode = 0
+offset_left = 220.0
+offset_top = 34.0
+offset_right = 415.0
+offset_bottom = 98.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 46
+text = "You Win!"
+
+[node name="Button" type="Button" parent="GameOver" unique_id=1591470065]
+layout_mode = 0
+offset_left = 272.0
+offset_top = 148.0
+offset_right = 369.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 32
+text = "Menu"
+
+[connection signal="pressed" from="GameOver/Button" to="." method="_on_button_pressed"]
