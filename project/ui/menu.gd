@@ -5,6 +5,7 @@ func _ready() -> void:
 	$AnimationPlayer.play("title_screen")
 	AudioStreamPlayerGlobal.play_level_music()
 
+
 func _on_start_pressed() -> void:
 	get_tree().change_scene_to_file("res://world/world.tscn")
 
